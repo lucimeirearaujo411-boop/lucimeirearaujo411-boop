@@ -36,6 +36,12 @@ Caso prático simulado demonstrando uma abordagem estruturada para investigaçã
 
 ➡️ [Ver case de suporte](https://github.com/lucimeirearaujo411-boop/suporte_cs_llonze)
 
+### Case 2 — Falha de Acesso por Credenciais Expiradas
+
+Caso prático simulado sobre investigação de problemas de autenticação, orientação segura ao usuário, redefinição de credenciais e validação da solução.
+
+➡️ [Ver segundo case](https://github.com/lucimeirearaujo411-boop/suporte_cs_llonze/blob/main/case-02-senha-expirada.md)
+
 ## 📫 Contato
 
 💼 [LinkedIn](https://www.linkedin.com/in/lucimeire-ara%C3%BAjo-738305172/)
